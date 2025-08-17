@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salam's Blog</title>
+  <style>
+    /* ===== Base Styling ===== */
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background-color: #fdfbf7;
+      color: #2c2c2c;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Times New Roman', serif;
+      font-weight: normal;
+    }
+
+    /* ===== Navigation Bar ===== */
+    header {
+      background-color: #1f2a24; /* deep green-black */
+      color: #fdfbf7;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      margin-left: 2rem;
+      font-size: 1rem;
+      color: #fdfbf7;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #c9a66b; /* muted gold accent */
+    }
+
+    /* ===== Blog Section ===== */
+    #posts {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    #posts h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+      border-bottom: 2px solid #c9a66b;
+      display: inline-block;
+      padding-bottom: 0.5rem;
+    }
+
+    .post {
+      border-bottom: 1px solid #d4c9b9;
+      padding: 1.5rem 0;
+    }
+
+    .post:last-child {
+      border-bottom: none;
+    }
+
+    .post h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.5rem;
+      color: #1f2a24;
+    }
+
+    .post .date {
+      font-size: 0.9rem;
+      color: #7a756c;
+      margin-bottom: 0.5rem;
+    }
+
+    .post p {
+      color: #3a3a3a;
+      margin: 0;
+    }
+
+    /* ===== Sections (About & Contact) ===== */
+    section {
+      max-width: 800px;
+      margin: 4rem auto;
+      padding: 0 1rem;
+    }
+
+    section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #c9a66b;
+      display: inline-block;
+    }
+
+    section p {
+      font-size: 1rem;
+      color: #333;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: #1f2a24;
+      color: #fdfbf7;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #c9a66b;
+      margin: 0 0.5rem;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header & Navbar ===== -->
+  <header>
+    <h1>Salam's Blog</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== Blog Section ===== -->
+  <section id="posts">
+    <h2>From My Desk</h2>
+
+    <article class="post">
+      <h3>The Timeless Art of Simplicity</h3>
+      <div class="date">August 17, 2025</div>
+      <p>Exploring how understated elegance defines the old money lifestyle, from personal style to everyday habits...</p>
+    </article>
+
+    <article class="post">
+      <h3>Why Quality Outlasts Trends</h3>
+      <div class="date">August 10, 2025</div>
+      <p>A look at craftsmanship, heritage brands, and the philosophy of buying less but better...</p>
+    </article>
+
+    <article class="post">
+      <h3>The Gentleman’s Reading List</h3>
+      <div class="date">August 3, 2025</div>
+      <p>Books that shaped the minds of those who value refinement, intellect, and quiet power...</p>
+    </article>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section id="about">
+    <h2>About</h2>
+    <p>My name is <strong>Abdeslam El Bahi</strong>. I’m an English Literature student, and this blog is where I put out my daily thoughts, my plans, and whatever is on my mind. 
+    </p>
+    <p>I love reading, I enjoy working out, and I’m a big fan of chess and boxing. 
+    This space is not about trying to impress people — it’s about self-improvement, discipline, and expressing myself with honesty and style. 
+    Think of it as a digital notebook, a record of growth. 
+    </p>
+    <p>If you’re into refinement, straight talk, and building yourself into a stronger man, then you’ll probably vibe with what I write here.</p>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Feel free to connect with me:</p>
+    <p>
+      <a href="https://www.instagram.com/abd_salamlbahi/" target="_blank">Instagram</a> | 
+      <a href="https://www.linkedin.com/in/abd-salam-a54864325/" target="_blank">LinkedIn</a>
+    </p>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>&copy; 2025 Salam's Blog. All rights reserved.</p>
+    <p>
+      <a href="https://www.instagram.com/abd_salamlbahi/" target="_blank">Instagram</a> • 
+      <a href="https://www.linkedin.com/in/abd-salam-a54864325/" target="_blank">LinkedIn</a>
+    </p>
+  </footer>
+
+</body>
+</html>
